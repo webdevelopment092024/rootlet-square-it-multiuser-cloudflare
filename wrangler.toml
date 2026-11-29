@@ -14,4 +14,4 @@ database_id = "13980677-fc7c-4e53-8c6b-4beed2e9dfc5"
 
 [vars]
 APP_ENV = "production"
-ALLOWED_ORIGIN = "https://app.rootlet-square-it.workers.dev"
+ALLOWED_ORIGIN = "https://app.rootlet-square-it.dev"
