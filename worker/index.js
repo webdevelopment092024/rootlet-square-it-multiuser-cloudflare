@@ -113,8 +113,12 @@ export default {async fetch(req,env){
    }
   }
   return json({error:"Not found"},404,corsOrigin);
- }catch(e) {
-  console.error("API ERROR:", e);
-  return json({error:"Server error"},500,corsOrigin);
+ }catch(error) {
+  console.error("Worker API Error:", error);
+  return json(
+    {error:"Server error"},
+    500,
+    corsOrigin
+  );
 }
 }};
