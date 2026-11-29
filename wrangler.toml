@@ -1,5 +1,4 @@
-name = "rootlet-square-it"
-main = "worker/index.js"
+name = "rootlet-square-it-multiuser-cloudflare"main = "worker/index.js"
 compatibility_date = "2026-11-28"
 
 [assets]
@@ -10,7 +9,7 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "rootlet-square-it"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "13980677-fc7c-4e53-8c6b-4beed2e9dfc5"
 
 [vars]
 APP_ENV = "production"
