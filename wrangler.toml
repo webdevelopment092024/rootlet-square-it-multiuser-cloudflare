@@ -1,4 +1,5 @@
-name = "rootlet-square-it-multiuser-cloudflare"main = "worker/index.js"
+name = "rootlet-square-it-multiuser-cloudflare"
+main = "worker/index.js"
 compatibility_date = "2026-11-28"
 
 [assets]
