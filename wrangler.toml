@@ -1,0 +1,17 @@
+name = "rootlet-square-it"
+main = "worker/index.js"
+compatibility_date = "2026-11-28"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rootlet-square-it"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+APP_ENV = "production"
+ALLOWED_ORIGIN = "https://YOUR-WEBSITE-DOMAIN"
